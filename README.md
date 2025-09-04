@@ -1,2 +1,2 @@
-# delts-demo
-this is a demo for git and git hub class
+# delta-demo
+this is a demo for git &amp; git hub class.
